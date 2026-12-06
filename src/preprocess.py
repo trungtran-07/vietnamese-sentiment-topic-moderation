@@ -1,4 +1,4 @@
-!pip install -q underthesea
+pip install -q underthesea
 import re
 import unicodedata
 from underthesea import word_tokenize
